@@ -1,0 +1,19 @@
+<style>
+button {
+background-color:red;
+border-radius:40px;
+}
+h1 {
+color:blue;
+margin:8px;
+padding:7px;
+}
+img {
+  width:100px;
+  height:150px;
+border-radius: 100px;
+}
+footer {
+  color:red;
+  
+}
